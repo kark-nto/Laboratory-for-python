@@ -2,6 +2,7 @@
 # Storage:
 ## -Laboratory№3:
 ###  -ex1.py
+> ns
 ###  -ex2.py
 ###  -ex3.py
 ###  -ex4.py
